@@ -22,8 +22,9 @@ I'm also learning reverse engineering through CTFs. My org projects live at \
 [404Founders-26](https://github.com/404Founders-26).
 """
 
-# Projects with a public repo. The first one gets the wide card.
-# area is one of the [areas] below. Stars are filled in automatically.
+# Projects with a public repo. wide = true gives a full-width card (the first one
+# is wide anyway); the rest pair up two to a row. area is one of the [areas] below.
+# Stars are filled in automatically.
 [[featured]]
 repo = "404Founders-26/AgentCreator"
 title = "AgentCreator"
@@ -37,6 +38,22 @@ pipeline = [
   ["Train", "LoRA on the student"],
   ["Score", "against the base model"],
   ["Export", "GGUF, plus a speed test"],
+]
+
+[[featured]]
+repo = "TechnoDemon22/OverClock-Launcher"
+title = "OverClock Launcher"
+area = "Games"
+wide = true
+summary = "A Minecraft: Java Edition launcher for Windows that gets the most out of the PC it runs on, and hosts servers your friends can join with no router setup."
+tech = ["TypeScript", "Electron", "React", "Node.js"]
+pipeline = [
+  ["Install", "any version, plus Fabric or Forge"],
+  ["Mod", "from Modrinth in one click"],
+  ["Tune", "memory and JVM for your PC"],
+  ["Play", "the right Java, fetched for you"],
+  ["Host", "Paper, vanilla or Fabric"],
+  ["Share", "LAN, VPN, UPnP or playit.gg"],
 ]
 
 [[featured]]

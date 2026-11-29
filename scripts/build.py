@@ -66,19 +66,27 @@ def main():
         if meta.get("private"):
             print(f"warning: {item['repo']} is private; its card would link to a 404")
         item["_meta"] = meta
-    if featured:
-        first = featured[0]
-        src = save(panels.flagship(first, first["_meta"], user), f"{slug(first['repo'])}.svg")
-        blocks.append(_link(first, src, "100%"))
-    rest = featured[1:]
-    for i in range(0, len(rest), 2):
-        pair = rest[i:i + 2]
-        cells = []
-        for side, item in zip(("left", "right"), pair):
-            src = save(panels.module(item, item["_meta"], user, side=side), f"{slug(item['repo'])}.svg")
-            cells.append(_link(item, src, "49.9%"))
-        # no whitespace between the links: the gutter is drawn inside the images
-        blocks.append("<p>" + "".join(cells) + "</p>")
+    # wide cards stand alone; the rest pair up two to a row
+    pending = []
+
+    def flush():
+        for i in range(0, len(pending), 2):
+            cells = []
+            for side, item in zip(("left", "right"), pending[i:i + 2]):
+                src = save(panels.module(item, item["_meta"], user, side=side), f"{slug(item['repo'])}.svg")
+                cells.append(_link(item, src, "49.9%"))
+            # no whitespace between the links: the gutter is drawn inside the images
+            blocks.append("<p>" + "".join(cells) + "</p>")
+        pending.clear()
+
+    for i, item in enumerate(featured):
+        if item.get("wide", i == 0):
+            flush()
+            src = save(panels.flagship(item, item["_meta"], user), f"{slug(item['repo'])}.svg")
+            blocks.append(_link(item, src, "100%"))
+        else:
+            pending.append(item)
+    flush()
 
     if cfg.get("works"):
         doc = panels.works(cfg["works"], cfg["areas"]["order"])
