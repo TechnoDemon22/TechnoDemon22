@@ -95,5 +95,6 @@ barcode = "TECHNODEMON22"
 # Code by language: your public repos plus these, measured by GitHub.
 [languages]
 extra_repos = ["404Founders-26/AgentCreator"]
-ignore = ["HTML", "CSS", "SCSS", "Jupyter Notebook", "Batchfile", "PowerShell", "Shell", "Dockerfile", "Procfile", "Makefile"]
+# TeX: GitHub mistakes PyInstaller build files (*.toc) for LaTeX.
+ignore = ["HTML", "CSS", "SCSS", "TeX", "Jupyter Notebook", "Batchfile", "PowerShell", "Shell", "Dockerfile", "Procfile", "Makefile"]
 show = 6
