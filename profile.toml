@@ -57,6 +57,13 @@ pipeline = [
 ]
 
 [[featured]]
+repo = "TechnoDemon22/CyberTool"
+title = "CyberTool"
+area = "Security"
+summary = "Audits a site or server you're allowed to test: DNS, certificates, security headers, cookies and open ports, with an A–F grade and fixes."
+tech = ["Python", "Streamlit", "Jinja2", "dnspython"]
+
+[[featured]]
 repo = "TheInitiators26/email-threat-detection-sih"
 title = "Email Threat Detection"
 area = "Security"

@@ -193,13 +193,17 @@ def flagship(item, meta, user):
     return doc
 
 
-def module(item, meta, user, side=None, gutter=28):
+def module(item, meta, user, side=None, gutter=28, full=False):
     """A project card. side="left"/"right" bakes half the gutter into the image,
-    so two cards at 49.9% width sit flush with the full-width cards."""
-    W, H, pad = 640, 344, 40
+    so two cards at 49.9% width sit flush with the full-width cards. full=True
+    draws a lone card across the whole row, with the same type sizes."""
+    reg, med, sb = regular(), medium(), semibold()
+    W, H, pad = (1280, 0, 40) if full else (640, 344, 40)
+    if full:
+        n = len(reg.wrap(item["summary"], 24, W - 2 * pad))
+        H = 170 + 34 * (min(n, 3) - 1) + 100
     Wp = W - (gutter // 2 if side else 0)
     dx = gutter // 2 if side == "right" else 0
-    reg, med, sb = regular(), medium(), semibold()
     alt = f'{item["title"]}: {item["summary"]}'
     doc = Doc(W, H, item["title"], alt)
     led.define(doc, 10)
