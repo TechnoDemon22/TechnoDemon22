@@ -1,0 +1,107 @@
+{
+ "lang_bytes": {
+  "404Founders-26/AgentCreator": {
+   "Batchfile": 14791,
+   "CSS": 25623,
+   "HTML": 21783,
+   "JavaScript": 60791,
+   "Python": 4324544,
+   "Shell": 1021
+  },
+  "TechnoDemon22/Algorithm": {
+   "C": 3369
+  },
+  "TechnoDemon22/Solo-Leveling-Habit-Tracker": {
+   "CSS": 84075,
+   "HTML": 1002907,
+   "JavaScript": 23200,
+   "Python": 912
+  },
+  "TechnoDemon22/TaskManager": {
+   "CSS": 30367,
+   "HTML": 16943,
+   "JavaScript": 42372
+  },
+  "TechnoDemon22/polyball": {
+   "CSS": 14384,
+   "HTML": 1344,
+   "JavaScript": 3276,
+   "TypeScript": 356529
+  },
+  "TechnoDemon22/smart-finance-manager": {
+   "Batchfile": 5183,
+   "CSS": 1846,
+   "HTML": 1231,
+   "JavaScript": 155010,
+   "Python": 60558
+  }
+ },
+ "measured": [
+  "404Founders-26/AgentCreator",
+  "TechnoDemon22/Algorithm",
+  "TechnoDemon22/Solo-Leveling-Habit-Tracker",
+  "TechnoDemon22/TaskManager",
+  "TechnoDemon22/polyball",
+  "TechnoDemon22/smart-finance-manager"
+ ],
+ "public_owned": [
+  "TechnoDemon22/Solo-Leveling-Habit-Tracker",
+  "TechnoDemon22/TaskManager",
+  "TechnoDemon22/polyball",
+  "TechnoDemon22/Algorithm",
+  "TechnoDemon22/smart-finance-manager"
+ ],
+ "repos": {
+  "404Founders-26/AgentCreator": {
+   "private": false,
+   "stars": 0
+  },
+  "TechnoDemon22/Algorithm": {
+   "private": false,
+   "stars": 0
+  },
+  "TechnoDemon22/Solo-Leveling-Habit-Tracker": {
+   "private": false,
+   "stars": 0
+  },
+  "TechnoDemon22/TaskManager": {
+   "private": false,
+   "stars": 0
+  },
+  "TechnoDemon22/polyball": {
+   "private": false,
+   "stars": 0
+  },
+  "TechnoDemon22/smart-finance-manager": {
+   "private": false,
+   "stars": 0
+  },
+  "TheInitiators26/email-threat-detection-sih": {
+   "private": false,
+   "stars": 0
+  },
+  "srushtikshinde95/CuraTwin": {
+   "private": false,
+   "stars": 0
+  }
+ },
+ "shares": [
+  [
+   "Python",
+   87
+  ],
+  [
+   "TypeScript",
+   7
+  ],
+  [
+   "JavaScript",
+   6
+  ],
+  [
+   "C",
+   0
+  ]
+ ],
+ "updated": "2026-11-29"
+}

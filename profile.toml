@@ -1,0 +1,99 @@
+# Everything on the profile comes from this file.
+# Edit it on GitHub, commit, and the "Render profile" workflow redraws
+# README.md and every image in assets/ within a minute or two.
+
+[profile]
+user = "TechnoDemon22"
+# Shown on the LED display. The LED font has A-Z, a-z, 0-9 and - . : ! ?
+display_name = "TechnoDemon"
+
+[hero]
+tagline = "I build local AI tools, security software and games."
+subline = "Engineering student, Cyber Security & IoT"
+status = ""   # e.g. "Now building X" adds a lit status light; empty hides it
+
+[intro]
+markdown = """
+I'm an engineering student in Cyber Security & IoT. Lately that means distilling big open LLMs \
+into small, fast specialists, tracing where suspicious emails really come from, and building \
+real-time multiplayer games for the browser.
+
+I'm also learning reverse engineering through CTFs. My org projects live at \
+[404Founders-26](https://github.com/404Founders-26).
+"""
+
+# Projects with a public repo. The first one gets the wide card.
+# area is one of the [areas] below. Stars are filled in automatically.
+[[featured]]
+repo = "404Founders-26/AgentCreator"
+title = "AgentCreator"
+area = "AI"
+summary = "Distils a big open-source LLM into a small, fast specialist. It keeps only the teacher answers it can verify, such as code that passes its tests, then LoRA-trains the student and checks it against the untouched base model."
+tech = ["Python", "PyTorch", "Unsloth", "Ollama"]
+pipeline = [
+  ["Teacher", "Qwen3.5-9B on Ollama"],
+  ["Generate", "specialty prompts"],
+  ["Verify", "tests and answer checks"],
+  ["Train", "LoRA on the student"],
+  ["Score", "against the base model"],
+  ["Export", "GGUF, plus a speed test"],
+]
+
+[[featured]]
+repo = "TheInitiators26/email-threat-detection-sih"
+title = "Email Threat Detection"
+area = "Security"
+credit = "Team project"
+summary = "Traces where a suspicious email really came from. Rebuilds relay hops, checks SPF, DKIM and DMARC, and explains a 0–100 risk score."
+tech = ["Python", "FastAPI", "React", "TypeScript"]
+
+[[featured]]
+repo = "TechnoDemon22/polyball"
+title = "Polyball"
+area = "Games"
+summary = "Multiplayer Pong on a polygon arena, played in the browser. Knocked-out players turn into walls, so rallies speed up until one player is left."
+tech = ["TypeScript", "React", "WebSockets", "Node.js"]
+
+[[featured]]
+repo = "srushtikshinde95/CuraTwin"
+title = "CuraTwin"
+area = "AI"
+credit = "Team project"
+summary = "A digital twin for type 2 diabetes. Combines health-record history with wearable-style data to estimate the risk of a high blood sugar event."
+tech = ["Python", "FastAPI", "XGBoost", "JavaScript"]
+
+[[featured]]
+repo = "TechnoDemon22/smart-finance-manager"
+title = "Smart Finance Manager"
+area = "Apps"
+summary = "A Windows desktop app for tracking spending, with category budgets and alerts, month-end forecasts and outlier detection, in one installer."
+tech = ["Python", "Flask", "React", "Electron"]
+
+# Work that isn't public yet. Add [[works]] entries to show an "In the works" panel:
+# [[works]]
+# area = "AI"
+# name = "My project"
+# summary = "One line about what it does."
+
+[areas]
+order = ["AI", "Security", "Games", "Apps"]
+
+# The spec label. Rows print in this order.
+[stack]
+"Languages" = "Python, TypeScript, JavaScript, C, C#, Java"
+"AI and ML" = "PyTorch, Unsloth, Hugging Face, Ollama, llama.cpp, scikit-learn"
+"Web and apps" = "React, Vite, Node.js, FastAPI, Flask, WebSockets, Three.js, Electron"
+"Security" = "Linux, CTFs, reverse engineering, email forensics"
+"Games and 3D" = "Unity 6, Blender, Roblox Studio"
+"Setup" = "Windows + WSL2, Docker, Arduino"
+
+[label]
+model = "Model TD-22"
+origin = ""   # optional line printed next to the barcode; empty prints the barcode text
+barcode = "TECHNODEMON22"
+
+# Code by language: your public repos plus these, measured by GitHub.
+[languages]
+extra_repos = ["404Founders-26/AgentCreator"]
+ignore = ["HTML", "CSS", "SCSS", "Jupyter Notebook", "Batchfile", "PowerShell", "Shell", "Dockerfile", "Procfile", "Makefile"]
+show = 6
