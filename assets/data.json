@@ -11,6 +11,12 @@
   "TechnoDemon22/Algorithm": {
    "C": 3369
   },
+  "TechnoDemon22/CyberTool": {
+   "Batchfile": 509,
+   "CSS": 4606,
+   "HTML": 12832,
+   "Python": 82120
+  },
   "TechnoDemon22/OverClock-Launcher": {
    "CSS": 27764,
    "HTML": 537,
@@ -47,6 +53,7 @@
  "measured": [
   "404Founders-26/AgentCreator",
   "TechnoDemon22/Algorithm",
+  "TechnoDemon22/CyberTool",
   "TechnoDemon22/OverClock-Launcher",
   "TechnoDemon22/Solo-Leveling-Habit-Tracker",
   "TechnoDemon22/TaskManager",
@@ -55,6 +62,7 @@
  ],
  "public_owned": [
   "TechnoDemon22/Algorithm",
+  "TechnoDemon22/CyberTool",
   "TechnoDemon22/OverClock-Launcher",
   "TechnoDemon22/polyball",
   "TechnoDemon22/smart-finance-manager",
@@ -67,6 +75,10 @@
    "stars": 0
   },
   "TechnoDemon22/Algorithm": {
+   "private": false,
+   "stars": 0
+  },
+  "TechnoDemon22/CyberTool": {
    "private": false,
    "stars": 0
   },
