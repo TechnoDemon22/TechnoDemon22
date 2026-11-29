@@ -15,7 +15,8 @@
    "CSS": 84075,
    "HTML": 1002907,
    "JavaScript": 23200,
-   "Python": 912
+   "Python": 912,
+   "TeX": 239713
   },
   "TechnoDemon22/TaskManager": {
    "CSS": 30367,
@@ -24,16 +25,17 @@
   },
   "TechnoDemon22/polyball": {
    "CSS": 14384,
+   "Dockerfile": 1827,
    "HTML": 1344,
    "JavaScript": 3276,
-   "TypeScript": 356529
+   "TypeScript": 356304
   },
   "TechnoDemon22/smart-finance-manager": {
    "Batchfile": 5183,
    "CSS": 1846,
    "HTML": 1231,
    "JavaScript": 155010,
-   "Python": 60558
+   "Python": 63406
   }
  },
  "measured": [
@@ -45,11 +47,11 @@
   "TechnoDemon22/smart-finance-manager"
  ],
  "public_owned": [
-  "TechnoDemon22/Solo-Leveling-Habit-Tracker",
-  "TechnoDemon22/TaskManager",
-  "TechnoDemon22/polyball",
   "TechnoDemon22/Algorithm",
-  "TechnoDemon22/smart-finance-manager"
+  "TechnoDemon22/polyball",
+  "TechnoDemon22/smart-finance-manager",
+  "TechnoDemon22/Solo-Leveling-Habit-Tracker",
+  "TechnoDemon22/TaskManager"
  ],
  "repos": {
   "404Founders-26/AgentCreator": {
@@ -88,7 +90,7 @@
  "shares": [
   [
    "Python",
-   87
+   83
   ],
   [
    "TypeScript",
@@ -96,7 +98,11 @@
   ],
   [
    "JavaScript",
-   6
+   5
+  ],
+  [
+   "TeX",
+   5
   ],
   [
    "C",
