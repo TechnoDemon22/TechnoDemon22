@@ -137,11 +137,11 @@ def _stars(doc, right, y, stars, size):
 WARNINGS = []
 
 
-def _clip(lines, n, font, size, width, what):
+def _clip(lines, n, font, size, width, what, where="in profile.toml"):
     """Keep at most n lines; note it so the build can say what to shorten."""
     if len(lines) <= n:
         return lines
-    WARNINGS.append(f"{what} is too long and was cut off; shorten it in profile.toml")
+    WARNINGS.append(f"{what} is too long and was cut off; shorten it {where}")
     return lines[: n - 1] + [font.fit(" ".join(lines[n - 1:]), size, width)]
 
 
@@ -216,7 +216,8 @@ def module(item, meta, user, side=None, gutter=28, full=False):
         doc.text(reg, credit, Wp - pad, 58, 21, INK_FAINT, anchor="end")
     doc.text(sb, sb.fit(item["title"], 40, Wp - 2 * pad), pad, 122, 40, INK)
     lines = _clip(reg.wrap(item["summary"], 24, Wp - 2 * pad), 3, reg, 24, Wp - 2 * pad,
-                  f'{item["title"]} summary')
+                  f'{item["title"]} summary',
+                  "in the repo's description on GitHub" if item.get("auto") else "in profile.toml")
     for i, ln in enumerate(lines):
         doc.text(reg, ln, pad, 170 + i * 34, 24, INK_DIM)
     tech = ", ".join(item.get("tech", []))

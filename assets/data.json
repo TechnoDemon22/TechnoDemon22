@@ -17,6 +17,13 @@
    "HTML": 12832,
    "Python": 82120
   },
+  "TechnoDemon22/Employee-Payroll-System": {
+   "Batchfile": 460,
+   "CSS": 18305,
+   "HTML": 64812,
+   "JavaScript": 3606,
+   "Python": 67977
+  },
   "TechnoDemon22/OverClock-Launcher": {
    "CSS": 27764,
    "HTML": 537,
@@ -54,15 +61,39 @@
   "404Founders-26/AgentCreator",
   "TechnoDemon22/Algorithm",
   "TechnoDemon22/CyberTool",
+  "TechnoDemon22/Employee-Payroll-System",
   "TechnoDemon22/OverClock-Launcher",
   "TechnoDemon22/Solo-Leveling-Habit-Tracker",
   "TechnoDemon22/TaskManager",
   "TechnoDemon22/polyball",
   "TechnoDemon22/smart-finance-manager"
  ],
+ "packages": {
+  "TechnoDemon22/Algorithm": {
+   "names": [],
+   "pushed": "2026-09-10T14:34:48Z"
+  },
+  "TechnoDemon22/Employee-Payroll-System": {
+   "names": [
+    "flask",
+    "werkzeug",
+    "pymysql"
+   ],
+   "pushed": "2026-11-29T18:58:33Z"
+  },
+  "TechnoDemon22/Solo-Leveling-Habit-Tracker": {
+   "names": [],
+   "pushed": "2026-01-01T08:51:48Z"
+  },
+  "TechnoDemon22/TaskManager": {
+   "names": [],
+   "pushed": "2026-08-01T10:37:52Z"
+  }
+ },
  "public_owned": [
   "TechnoDemon22/Algorithm",
   "TechnoDemon22/CyberTool",
+  "TechnoDemon22/Employee-Payroll-System",
   "TechnoDemon22/OverClock-Launcher",
   "TechnoDemon22/polyball",
   "TechnoDemon22/smart-finance-manager",
@@ -75,32 +106,76 @@
    "stars": 0
   },
   "TechnoDemon22/Algorithm": {
+   "archived": false,
+   "created": "2026-09-10T14:32:12Z",
+   "description": "",
    "private": false,
-   "stars": 0
+   "pushed": "2026-09-10T14:34:48Z",
+   "stars": 0,
+   "topics": []
   },
   "TechnoDemon22/CyberTool": {
+   "archived": false,
+   "created": "2026-11-29T18:19:16Z",
+   "description": "",
    "private": false,
-   "stars": 0
+   "pushed": "2026-11-29T18:20:08Z",
+   "stars": 0,
+   "topics": []
+  },
+  "TechnoDemon22/Employee-Payroll-System": {
+   "archived": false,
+   "created": "2026-11-29T18:45:26Z",
+   "description": "Payroll web app in Flask and SQLite: attendance, overtime, allowances, PF/TDS deductions, payslips and reports",
+   "private": false,
+   "pushed": "2026-11-29T18:58:33Z",
+   "stars": 0,
+   "topics": []
   },
   "TechnoDemon22/OverClock-Launcher": {
+   "archived": false,
+   "created": "2026-11-29T17:19:28Z",
+   "description": "",
    "private": false,
-   "stars": 0
+   "pushed": "2026-11-29T17:47:36Z",
+   "stars": 0,
+   "topics": []
   },
   "TechnoDemon22/Solo-Leveling-Habit-Tracker": {
+   "archived": false,
+   "created": "2026-01-01T08:34:00Z",
+   "description": "",
    "private": false,
-   "stars": 0
+   "pushed": "2026-01-01T08:51:48Z",
+   "stars": 0,
+   "topics": []
   },
   "TechnoDemon22/TaskManager": {
+   "archived": false,
+   "created": "2026-08-01T10:12:31Z",
+   "description": "An aesthetic habit tracker",
    "private": false,
-   "stars": 0
+   "pushed": "2026-08-01T10:37:52Z",
+   "stars": 0,
+   "topics": []
   },
   "TechnoDemon22/polyball": {
+   "archived": false,
+   "created": "2026-08-27T16:06:08Z",
+   "description": "",
    "private": false,
-   "stars": 0
+   "pushed": "2026-08-27T17:37:44Z",
+   "stars": 0,
+   "topics": []
   },
   "TechnoDemon22/smart-finance-manager": {
+   "archived": false,
+   "created": "2026-09-19T18:46:41Z",
+   "description": "",
    "private": false,
-   "stars": 0
+   "pushed": "2026-09-19T18:58:14Z",
+   "stars": 0,
+   "topics": []
   },
   "TheInitiators26/email-threat-detection-sih": {
    "private": false,
@@ -129,5 +204,5 @@
    0
   ]
  ],
- "updated": "2026-11-29"
+ "updated": "2026-11-30"
 }

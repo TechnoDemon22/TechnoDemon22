@@ -24,7 +24,8 @@ I'm also learning reverse engineering through CTFs. My org projects live at \
 
 # Projects with a public repo. wide = true gives a full-width card (the first one
 # is wide anyway); the rest pair up two to a row. area is one of the [areas] below.
-# Stars are filled in automatically.
+# Stars are filled in automatically. Public repos you don't list here still get
+# a card of their own: see [auto] further down.
 [[featured]]
 repo = "404Founders-26/AgentCreator"
 title = "AgentCreator"
@@ -93,6 +94,14 @@ area = "Apps"
 summary = "A Windows desktop app for tracking spending, with category budgets and alerts, month-end forecasts and outlier detection, in one installer."
 tech = ["Python", "Flask", "React", "Electron"]
 
+# Every other public repo you own gets a card automatically, after the cards
+# above (forks and archived repos don't). It takes the repo's description from
+# its About box on GitHub, its languages and packages, and picks the area from
+# its name, description and topics. New repos appear within an hour.
+# To write a card yourself, add a [[featured]] entry for the repo instead.
+[auto]
+hide = []   # repo names to leave off, e.g. ["Algorithm"]
+
 # Work that isn't public yet. Add [[works]] entries to show an "In the works" panel:
 # [[works]]
 # area = "AI"
@@ -100,7 +109,7 @@ tech = ["Python", "Flask", "React", "Electron"]
 # summary = "One line about what it does."
 
 [areas]
-order = ["AI", "Security", "Games", "Apps"]
+order = ["AI", "Security", "Games", "Apps", "Algorithms"]
 
 # The spec label. Rows print in this order.
 [stack]

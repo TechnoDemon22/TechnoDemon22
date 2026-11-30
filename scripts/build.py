@@ -15,7 +15,7 @@ from pathlib import Path
 from xml.sax.saxutils import quoteattr
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from lib import gh, panels  # noqa: E402
+from lib import auto, gh, panels  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "assets"
@@ -60,7 +60,8 @@ def main():
     blocks.append(f'<img src="{src}" width="100%" alt={quoteattr(cfg["profile"]["display_name"] + " on a red LED dot-matrix display. " + hero["tagline"])}>')
     blocks.append(cfg["intro"]["markdown"].strip())
 
-    featured = cfg.get("featured", [])
+    # cards written in profile.toml first, then one for every other public repo
+    featured = cfg.get("featured", []) + auto.cards(cfg, cache)
     for i, item in enumerate(featured):
         meta = cache.get("repos", {}).get(item["repo"], {})
         if meta.get("private"):

@@ -5,11 +5,12 @@ on:
     branches: [main]
     paths: ["profile.toml", "scripts/**", ".github/workflows/render.yml"]
   schedule:
-    - cron: "23 3 * * *"   # daily; refreshes stars and code-by-language
+    - cron: "23 * * * *"   # hourly: new repos get a card, stars and languages refresh
   workflow_dispatch:
 
 permissions:
   contents: write
+  actions: write   # lets the last step keep the schedule switched on
 
 concurrency:
   group: render-profile
@@ -38,3 +39,12 @@ jobs:
           git commit -m "Render profile"
           git pull --rebase
           git push
+
+      # GitHub switches off schedules in public repos after 60 days without
+      # activity. Re-enabling the workflow restarts that count, so a quiet
+      # stretch never stops new repos from getting their cards.
+      - name: Keep the schedule switched on
+        if: github.event_name == 'schedule'
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/render.yml/enable"
+        env:
+          GH_TOKEN: ${{ github.token }}
