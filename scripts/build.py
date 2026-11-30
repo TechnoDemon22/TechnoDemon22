@@ -73,10 +73,10 @@ def main():
     def flush():
         for i in range(0, len(pending), 2):
             row = pending[i:i + 2]
-            if len(row) == 1:  # odd one out: a full-width card keeps the grid even
+            if len(row) == 1:  # odd one out: same size as the others, in the left column
                 item = row[0]
-                src = save(panels.module(item, item["_meta"], user, full=True), f"{slug(item['repo'])}.svg")
-                blocks.append(_link(item, src, "100%"))
+                src = save(panels.module(item, item["_meta"], user, side="left"), f"{slug(item['repo'])}.svg")
+                blocks.append("<p>" + _link(item, src, "49.9%") + "</p>")
                 continue
             cells = []
             for side, item in zip(("left", "right"), row):

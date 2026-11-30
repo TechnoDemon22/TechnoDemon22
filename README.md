@@ -19,6 +19,6 @@ I'm also learning reverse engineering through CTFs. My org projects live at [404
 
 <p><a href="https://github.com/TechnoDemon22/TaskManager"><img src="assets/taskmanager.svg" width="49.9%" alt="TaskManager: An aesthetic habit tracker."></a><a href="https://github.com/TechnoDemon22/Wraith-OS"><img src="assets/wraith-os.svg" width="49.9%" alt="Wraith OS: Written in Python."></a></p>
 
-<a href="https://github.com/TechnoDemon22/Solo-Leveling-Habit-Tracker"><img src="assets/solo-leveling-habit-tracker.svg" width="100%" alt="Solo Leveling Habit Tracker: Written in JavaScript."></a>
+<p><a href="https://github.com/TechnoDemon22/Solo-Leveling-Habit-Tracker"><img src="assets/solo-leveling-habit-tracker.svg" width="49.9%" alt="Solo Leveling Habit Tracker: Written in JavaScript."></a></p>
 
 <img src="assets/stack.svg" width="100%" alt="Stack. Languages: Python, TypeScript, JavaScript, C, C#, Java. AI and ML: PyTorch, Unsloth, Hugging Face, Ollama, llama.cpp, scikit-learn. Web and apps: React, Vite, Node.js, FastAPI, Flask, WebSockets, Three.js, Electron. Security: Linux, CTFs, reverse engineering, email forensics. Games and 3D: Unity 6, Blender, Roblox Studio. Setup: Windows + WSL2, Docker, Arduino. Code by language: Python 79%, TypeScript 15%, JavaScript 6%.">
