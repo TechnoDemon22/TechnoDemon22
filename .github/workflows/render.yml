@@ -44,7 +44,6 @@ jobs:
       # activity. Re-enabling the workflow restarts that count, so a quiet
       # stretch never stops new repos from getting their cards.
       - name: Keep the schedule switched on
-        if: github.event_name == 'schedule'
         run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/render.yml/enable"
         env:
           GH_TOKEN: ${{ github.token }}
