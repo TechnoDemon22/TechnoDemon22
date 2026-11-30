@@ -100,7 +100,7 @@ tech = ["Python", "Flask", "React", "Electron"]
 # its name, description and topics. New repos appear within an hour.
 # To write a card yourself, add a [[featured]] entry for the repo instead.
 [auto]
-hide = []   # repo names to leave off, e.g. ["Algorithm"]
+hide = []   # repo names to leave off, e.g. ["TaskManager"]
 
 # Work that isn't public yet. Add [[works]] entries to show an "In the works" panel:
 # [[works]]
